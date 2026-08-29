@@ -1,0 +1,127 @@
+/**
+ * Fallback Bikes Dataset for BikeRide
+ * Contains comprehensive bike models with realistic rental pricing and specifications.
+ */
+
+export const fallbackBikes = [
+  {
+    id: "bike-1",
+    name: "Royal Enfield Classic 350",
+    brand: "Royal Enfield",
+    type: "Cruiser",
+    engine: "349 CC",
+    fuel: "Petrol",
+    pricePerDay: 1200,
+    image: "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=800&q=80",
+    description: "The timeless Royal Enfield Classic 350 embodies the tradition of British motorcycle craftsmanship with modern reliability. Perfect for weekend getaways and scenic highway cruising.",
+    available: true,
+    mileage: "35 km/l",
+    topSpeed: "115 km/h",
+    rating: 4.8
+  },
+  {
+    id: "bike-2",
+    name: "Yamaha MT-15 V2",
+    brand: "Yamaha",
+    type: "Sports",
+    engine: "155 CC",
+    fuel: "Petrol",
+    pricePerDay: 950,
+    image: "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=800&q=80",
+    description: "Aggressive streetfighter styling packed with hyper-naked dynamics, upside-down front forks, and a high-revving VVA engine. Outstanding maneuverability in city traffic.",
+    available: true,
+    mileage: "45 km/l",
+    topSpeed: "130 km/h",
+    rating: 4.9
+  },
+  {
+    id: "bike-3",
+    name: "KTM Duke 200",
+    brand: "KTM",
+    type: "Sports",
+    engine: "199.5 CC",
+    fuel: "Petrol",
+    pricePerDay: 1100,
+    image: "https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=800&q=80",
+    description: "Raw ready-to-race performance with sharp razor-blade chassis design and punchy acceleration. Engineered for thrilling sprints and swift urban overtakes.",
+    available: true,
+    mileage: "33 km/l",
+    topSpeed: "140 km/h",
+    rating: 4.7
+  },
+  {
+    id: "bike-4",
+    name: "Honda Activa 6G",
+    brand: "Honda",
+    type: "Scooter",
+    engine: "109.5 CC",
+    fuel: "Petrol",
+    pricePerDay: 500,
+    image: "https://images.unsplash.com/photo-1571188654249-7a921c197071?auto=format&fit=crop&w=800&q=80",
+    description: "India's favorite reliable gearless scooter with exceptional fuel efficiency, silent start system, and spacious under-seat storage. Ideal for errands and city commuting.",
+    available: true,
+    mileage: "55 km/l",
+    topSpeed: "85 km/h",
+    rating: 4.6
+  },
+  {
+    id: "bike-5",
+    name: "TVS Apache RTR 200 4V",
+    brand: "TVS",
+    type: "Sports",
+    engine: "197.7 CC",
+    fuel: "Petrol",
+    pricePerDay: 900,
+    image: "https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?auto=format&fit=crop&w=800&q=80",
+    description: "Race-tuned fuel injection with multiple ride modes, slipper clutch, and Bluetooth telemetry connectivity. Precision handling and thrilling throttle response.",
+    available: true,
+    mileage: "38 km/l",
+    topSpeed: "128 km/h",
+    rating: 4.7
+  },
+  {
+    id: "bike-6",
+    name: "Royal Enfield Hunter 350",
+    brand: "Royal Enfield",
+    type: "Cruiser",
+    engine: "349 CC",
+    fuel: "Petrol",
+    pricePerDay: 1050,
+    image: "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=800&q=80",
+    description: "Compact and agile modern roadster with punchy low-end torque, nimble handling, and a distinct retro-modern exhaust thump. Born for tight urban turns.",
+    available: true,
+    mileage: "36 km/l",
+    topSpeed: "114 km/h",
+    rating: 4.8
+  },
+  {
+    id: "bike-7",
+    name: "Yamaha YZF R15 V4",
+    brand: "Yamaha",
+    type: "Sports",
+    engine: "155 CC",
+    fuel: "Petrol",
+    pricePerDay: 1150,
+    image: "https://images.unsplash.com/photo-1615172282427-9a57ef2d142e?auto=format&fit=crop&w=800&q=80",
+    description: "Track-bred aerodynamic supersport with quickshifter, traction control, and Deltabox racing frame. Ultimate aerodynamic riding posture and cornering stability.",
+    available: false,
+    mileage: "42 km/l",
+    topSpeed: "145 km/h",
+    rating: 4.9
+  },
+  {
+    id: "bike-8",
+    name: "Honda Shine 125",
+    brand: "Honda",
+    type: "Commuter",
+    engine: "124 CC",
+    fuel: "Petrol",
+    pricePerDay: 600,
+    image: "https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=800&q=80",
+    description: "Smooth 5-speed commuter motorcycle offering unbeatable refinement, plush suspension comfort, and outstanding fuel economy for everyday urban travels.",
+    available: true,
+    mileage: "60 km/l",
+    topSpeed: "100 km/h",
+    rating: 4.5
+  }
+];
