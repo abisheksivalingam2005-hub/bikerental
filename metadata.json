@@ -1,0 +1,6 @@
+{
+  "name": "BikeRide – Bike Rental & Booking System",
+  "description": "Ride Your Way, Anytime, Anywhere. Rent premium bikes at affordable prices and explore the city freely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
